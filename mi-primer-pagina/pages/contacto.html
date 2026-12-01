@@ -1,59 +1,74 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gaming Zone-contacto</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
-<body>
-    <header>
-        <img src="logo.png" alt="Logo de Gaming Zone"  width="100">
-        <h1>GAMING ZONE</h1>
+
+<body class="fondo-pagina">
+    <header class="encabezado">
+        <img src="logo.png" alt="Logo de Gaming Zone" width="100">
+        <h1 class="titulo-principal">GAMING ZONE</h1>
         <P>Tu mundo, tus videojuegos</P>
+
+        <nav class="menu-navegacion">
+            <ul class="lista-menu">
+                <li><a class="enlace-menu" href="../index.html">Inicio</a></li>
+                <li><a class="enlace-menu" href="nosotros.html">Nosotros</a></li>
+                <li><a class="enlace-menu" href="servicios.html">Servicios</a></li>
+                <li><a class="enlace-menu" href="productos.html">Productos</a></li>
+                <li><a class="enlace-menu" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
     </header>
-    <nav> <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="productos.html">Productos</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-    </ul></nav>
-    <main><section>
-        <article>
-        <h2>Contactanos</h2>
-        <p> ¿Tenés alguna consulta sobre videojuegos,
-            consolas o accesorios gamer?
-            ¡Escribinos! En Gaming Zone estamos
-            para ayudarte.</p>
-            <h3>Formulario de contacto</h3>
-            <form>
-               <label for="nombre">Nombre:</label>
-               <br>
-    <input type="text" id="nombre" name="nombre" required>
-<br><br>
-    <label for="email">Correo electrónico:</label>
-    <br>
-    <input type="email" id="email" name="email" required>
-<br><br>
-    <label for="mensaje">Mensaje:</label>
-    <br>
-    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
-    <br><br>
-     <button type="submit">Enviar mensaje</button>
-      </form>
-        </article>
-    </section></main>
-    <footer>
-    <p>&copy; 2026 Gaming Zone. Todos los derechos reservados.</p>
+    <main class="contenido-principal">
+        <section>
+            <article>
+                <h2 class="subtitulos">Contactanos</h2>
+                <figure>
+                    <img class="imagen-contenido" src="contacto.jpg" alt="Soporte gamer de Gaming Zone" width="400">
+                    <figcaption>Estamos para ayudarte</figcaption>
+                </figure>
+                <p class="texto"> ¿Tenés alguna consulta sobre videojuegos,
+                    consolas o accesorios gamer?
+                    ¡Escribinos! En Gaming Zone estamos
+                    para ayudarte.</p>
+                <h3>Formulario de contacto</h3>
+                <form class="formulario-contacto">
+                    <label for="nombre">Nombre:</label>
+                    <br>
+                    <input class="campo-formulario" type="text" id="nombre" name="nombre" required>
+                    <br><br>
+                    <label for="email">Correo electrónico:</label>
+                    <br>
+                    <input class="campo-formulario" type="email" id="email" name="email" required>
+                    <br><br>
+                    <label for="mensaje">Mensaje:</label>
+                    <br>
+                    <textarea class="campo-formulario" id="mensaje" name="mensaje" rows="5" required></textarea>
+                    <br><br>
+                    <button class="boton-enviar" type="submit">Enviar mensaje</button>
+                </form>
+            </article>
+        </section>
+    </main>
+    <footer class="pie-pagina">
+        <p>&copy; 2026 Gaming Zone. Todos los derechos reservados.</p>
 
-    <h3>Seguinos en nuestras redes sociales</h3>
+        <h3>Seguinos en nuestras redes sociales</h3>
 
-    <ul>
-        <li><a href="https://www.instagram.com/">Instagram</a></li>
-        <li><a href="https://www.facebook.com/">Facebook</a></li>
-        <li><a href="https://www.tiktok.com/">TikTok</a></li>
-    </ul>
-</footer>
-    
+        <ul class="lista-redes">
+            <li><a class="enlace-redes" href="https://www.instagram.com/">Instagram</a></li>
+            <li><a class="enlace-redes" href="https://www.facebook.com/">Facebook</a></li>
+            <li><a class="enlace-redes" href="https://www.tiktok.com/">TikTok</a></li>
+        </ul>
+    </footer>
+
 </body>
+
 </html>
